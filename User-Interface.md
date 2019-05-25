@@ -34,3 +34,22 @@ A new template can be created by pressing New.
 
 If the link to Template Editor does not specify an existent template to be loaded, all content can be saved as new template or just dropped after use (user will be asked for confirmation).
 
+Template Editor has 5 panels:
+
+* Original Code
+
+* Selection Editor
+
+* Selections TreeView
+
+* Test Panel
+
+* Data Sample
+
+
+
+
+
+
+
+
