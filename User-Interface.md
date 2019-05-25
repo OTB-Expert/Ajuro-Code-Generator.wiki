@@ -46,7 +46,9 @@ Template Editor has 5 panels:
 
 * Data Sample
 
+User can paste a fragment of code that he wants to be the seed of it's template in the Original Code panel.
 
+User can select fragment of code from Original Code panel. Once the selection is made, he can define the selection in Selection Editor panel. Selection Name, Type, and Content can be edited.
 
 
 
