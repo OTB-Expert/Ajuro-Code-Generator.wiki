@@ -1,8 +1,12 @@
+# User Interface
+
 The UI can change between 3 modes:
 
 - Taking Notes
 - Template Editor
 - App Builder
+
+## Taking Notes
 
 In Taking Notes mode the user can manage his notes. 
 
@@ -21,4 +25,12 @@ The editor background changes in pale colors to show the status of the note (rea
 User can rename the selected note. The name will be updated in the tree-view as it's typed.
 
 User can delete a note by pressing Del button on Keyboard. A pop-up will ask for confirmation.
+
+## Template Editor
+
+Any note from Taking Notes mode can be edited as a template. 
+
+A new template can be created by pressing New.
+
+If the link to Template Editor does not specify an existent template to be loaded, all content can be saved as new template or just dropped after use (user will be asked for confirmation).
 
